@@ -1,0 +1,98 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(to right,#141e30,#243b55);
+  color:white;
+}
+
+.container{
+  width:450px;
+  padding:40px;
+  background:rgba(255,255,255,0.1);
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 5px 20px rgba(0,0,0,0.4);
+  backdrop-filter:blur(5px);
+}
+
+h1{
+  font-size:45px;
+  margin-bottom:30px;
+  color:#00e5ff;
+  letter-spacing:2px;
+}
+
+.timer{
+  font-size:55px;
+  font-weight:bold;
+  margin-bottom:35px;
+}
+
+.buttons{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+button{
+  padding:12px 25px;
+  border:none;
+  border-radius:30px;
+  font-size:17px;
+  cursor:pointer;
+  transition:0.3s;
+  color:white;
+}
+
+#startBtn{
+  background:#22c55e;
+}
+
+#pauseBtn{
+  background:#f59e0b;
+}
+
+#resetBtn{
+  background:#ef4444;
+}
+
+#lapBtn{
+  background:#3b82f6;
+}
+
+button:hover{
+  transform:scale(1.08);
+}
+
+.laps{
+  margin-top:35px;
+  text-align:left;
+}
+
+.laps h2{
+  margin-bottom:15px;
+  color:#00e5ff;
+}
+
+#lapList{
+  max-height:200px;
+  overflow-y:auto;
+  list-style:none;
+}
+
+#lapList li{
+  background:rgba(255,255,255,0.1);
+  padding:12px;
+  margin-bottom:10px;
+  border-radius:10px;
+}
